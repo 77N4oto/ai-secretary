@@ -1,0 +1,14 @@
+# Secrets
+.env
+*.env
+google_token.json
+client_secret_*.json
+credentials.json
+
+# Virtual environments
+.venv/
+discord_secretary/.venv/
+
+# Local runtime data
+secretary.db
+
